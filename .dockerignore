@@ -1,0 +1,7 @@
+**
+!Dockerfile
+!LICENSE
+!.npmrc
+!package.json
+!package-lock.json
+!server.js

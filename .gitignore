@@ -1,0 +1,23 @@
+# NEVER commit signing keys — governance/court ed25519 keypairs live here at runtime
+keys/
+secrets/
+backups/
+*.bak
+*.backup
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.pem
+*.key
+*.p12
+*.pfx
+node_modules/
+.env
+.env.*
+*.log
+coverage/
+**/__pycache__/
+*.py[cod]
+._*
+.DS_Store
